@@ -49,8 +49,10 @@ sibling uses the same medium ([4.3 rule](https://github.com/enriquegalicia/Aguac
 
 - **Header prompt:** Wide isometric low-poly 3D diorama of three small businesses side by side on one floating island: a construction site with a crane and an orange hard hat on a beam, a tiny startup office with glowing screens, and a warehouse with crates and a truck, all connected by a glowing green node-and-line path (a critical path) that runs through the centre. Clean, strategic, game-like. The path's central node sits in the central 60%. No text, letters, numbers, logos, phones or UI anywhere.
 - **Search background prompt:** Soft isometric low-poly terrain in warm greys and greens with tiny crates and trees only at the outer edges and corners. The top third and the centre must stay calm and nearly empty so a headline and phone screenshots can sit there. No text, letters, numbers, logos, phones or UI anywhere.
+- **Search layout:** bold
+- **Search subline:** en = Construction · Startup · Import & resale | es = Construcción · Startup · Importación y reventa
 - **Search screens:** 01, 02, 03
-- **Search headline:** en = Every shortcut has a real cost | es = Cada atajo tiene un costo real
+- **Search headline:** en = Run a business. Don't run out of cash. | es = Dirige un negocio sin quedarte sin efectivo
 - **Ink:** #1A1C20
 - **Font:** SFNS.ttf Condensed Black
 

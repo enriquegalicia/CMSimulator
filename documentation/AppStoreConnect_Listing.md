@@ -24,7 +24,7 @@ sheet wins. Check from the Aguach1leLabs repo:
 
 | Field | Value |
 |---|---|
-| Price | Free (no in-app purchases) |
+| Price | **$2.99 upfront (MX$69)**, no in-app purchases. That's the live price (Apple's lookup, 2026-11-24, as "CriticalPathSim"); this row said Free until 2026-11-28. Model: Paid |
 | Availability | All countries and regions **except Vietnam** (Games category; Vietnam requires a local game licence) |
 
 ## App Privacy
@@ -48,7 +48,7 @@ Cash-flow business simulator
 
 ### Promotional Text
 ```text
-Run a building contract, a startup or an import business on a live critical path. Watch the cash curve: profitable on paper is not the same as cash in the bank.
+Can you finish the job before the cash runs out? Build, launch or trade on a live critical path, and learn why profitable on paper isn't money in the bank.
 ```
 
 ### Description
@@ -90,6 +90,11 @@ https://enriquegalicia.github.io/Aguach1leLabs-pages/criticalpath/support.html
 https://enriquegalicia.github.io/Aguach1leLabs-pages/criticalpath/marketing.html
 ```
 
+### What's New
+```text
+Maintenance update. Everything works as before, and your runs, scores and Game Center progress stay right where they are.
+```
+
 ### Screenshots
 `store-assets/iphone-6.3/en-*.png` → iPhone 6.3" · `store-assets/ipad-13/en-*.png` → iPad 13". Upload in file-name order.
 
@@ -107,7 +112,7 @@ Simulador de flujo de caja
 
 ### Promotional Text
 ```text
-Dirige una obra, una startup o un negocio de importación sobre una ruta crítica viva. Vigila la curva de caja: rentable en papel no es dinero en el banco.
+¿Terminarás antes de quedarte sin efectivo? Construye, lanza o comercia sobre una ruta crítica viva y descubre por qué rentable en papel no es dinero en el banco.
 ```
 
 ### Description
@@ -149,6 +154,11 @@ https://enriquegalicia.github.io/Aguach1leLabs-pages/criticalpath/support.html
 https://enriquegalicia.github.io/Aguach1leLabs-pages/criticalpath/marketing.html
 ```
 
+### What's New
+```text
+Actualización de mantenimiento. Todo funciona como antes, y tus partidas, puntuaciones y progreso en Game Center se quedan donde están.
+```
+
 ### Screenshots
 `store-assets/iphone-6.3/es-*.png` · `store-assets/ipad-13/es-*.png`. The Spanish set shows the Spanish UI.
 
@@ -156,7 +166,7 @@ https://enriquegalicia.github.io/Aguach1leLabs-pages/criticalpath/marketing.html
 
 | Field | Value |
 |---|---|
-| Version | 1.0 (build 3, the resubmission) |
+| Version | 1.1 (build 8; 1.0 is live since 2026-10-26). The same game as 1.0, rebuilt so the version can carry the new search results image; version created in Connect 2026-11-28 |
 | Copyright | 2026 Aguach1leLabs |
 | Release | Automatically release this version (portfolio default; the older doc suggested manual, which is fine too) |
 | Game Center | On. Attach all five leaderboards to this version, by Leaderboard ID: `CP001` construction profit, `CP002` startup profit, `CP003` import profit, `CP004` cost master (low to high), `CP005` time master (low to high). Details: [GameCenter_Setup.md](GameCenter_Setup.md) |
@@ -174,5 +184,39 @@ https://enriquegalicia.github.io/Aguach1leLabs-pages/criticalpath/marketing.html
 
 ### Notes
 ```text
-Critical Path has no account system and no in-app purchases — everything is available immediately. To see Game Center leaderboards during review, sign in to a Sandbox Apple Account from the device's Settings app first; otherwise leaderboard submission silently no-ops by design (see in-app Settings → Diagnostics → Game Center for status). An insolvent (bankrupt) run does not post a score — that is intentional, not a bug; deliver a run to see a leaderboard submission.
+Thank you for reviewing Critical Path. Here are the six items you asked for, in your order.
+
+1. SCREEN RECORDING
+Attached in this section (Attachment). Recorded on <<paste in Connect: the recording device and its iOS version>>, from a fresh install of this build. It starts on the Home Screen, launches the game, plays a Construction run to delivery, posts its score to Game Center (sandbox account), and starts a Startup run. Critical Path has no account of its own (no registration, login or account deletion; Game Center is Apple's and optional), no user-generated content and no in-app purchases: everything is available immediately.
+
+2. PURPOSE AND AUDIENCE
+A business simulator for teens and adults who want to understand how businesses really run out of cash: students, people starting a company or a project, and strategy-game players. Each of three businesses (Construction, Startup, Import & Resale) has its own economy and a live schedule whose critical path sets the finish date; where every shortcut has a real cost and profit is the only score. It teaches cash flow, deadlines and trade-offs by playing them.
+
+3. HOW TO USE IT (no login, nothing to buy)
+Pick a business (Construction, Startup or Import & Resale) and start a run. To see Game Center leaderboards during review, sign in to a Sandbox Apple Account in the device's Settings first; otherwise leaderboard submission silently does nothing by design (Settings › Diagnostics › Game Center shows the status). An insolvent (bankrupt) run posts no score on purpose; deliver a run to see a submission.
+
+4. EXTERNAL SERVICES
+Apple Game Center only (optional). No servers of our own, accounts, analytics, ads, tracking, payments or AI services.
+
+5. REGIONS
+Not offered in Vietnam (a Games-category app there needs a local game licence). Everywhere else the same game and content, in English and Spanish.
+
+6. REGULATED INDUSTRY AND THIRD-PARTY MATERIAL
+Not applicable: a game, not financial, investment or business advice. Companies, clients and events are fictional (one text-only warehouse-injury event, no images). The economies, texts and art are our own; there is no protected third-party material.
+
+OTHER NOTES
+This update changes no features: it is the same game as the live 1.0, rebuilt as 1.1, with new App Store images (a search results image).
 ```
+
+### Attachment: the screen recording
+Uploaded under App Review Information › Attachment, with every submission. How to record: [APP_REVIEW_2_1_INFORMATION.md](https://github.com/enriquegalicia/Aguach1leLabs/blob/develop/APP_REVIEW_2_1_INFORMATION.md#the-screen-recording).
+
+| # | Do this | Shows Apple |
+|---|---|---|
+| 1 | On the Home Screen, start Screen Recording, then tap Critical Path's icon | The recording starts with launching the app |
+| 2 | Choose Construction and start a run | The first business |
+| 3 | Play decisions to delivery (or a shortened run): budget, crew, milestones | The core game |
+| 4 | On delivery, the score posts; open the Game Center leaderboard (sandbox account) | Optional leaderboards |
+| 5 | Settings › Diagnostics › Game Center | The diagnostics the notes mention |
+| 6 | Start a Startup run | A second economy |
+| 7 | Stop the recording from Control Center | — |

@@ -92,7 +92,7 @@ https://enriquegalicia.github.io/Aguach1leLabs-pages/criticalpath/marketing.html
 
 ### What's New
 ```text
-Maintenance update. Everything works as before, and your runs, scores and Game Center progress stay right where they are.
+Updated for iOS 27. Everything works as before, and your runs, scores and Game Center progress stay right where they are.
 ```
 
 ### Screenshots
@@ -156,7 +156,7 @@ https://enriquegalicia.github.io/Aguach1leLabs-pages/criticalpath/marketing.html
 
 ### What's New
 ```text
-Actualización de mantenimiento. Todo funciona como antes, y tus partidas, puntuaciones y progreso en Game Center se quedan donde están.
+Actualizada para iOS 27. Todo funciona como antes, y tus partidas, puntuaciones y progreso en Game Center se quedan donde están.
 ```
 
 ### Screenshots
@@ -166,7 +166,7 @@ Actualización de mantenimiento. Todo funciona como antes, y tus partidas, puntu
 
 | Field | Value |
 |---|---|
-| Version | 1.1 (build 8; 1.0 is live since 2026-10-26). The same game as 1.0, rebuilt so the version can carry the new search results image; version created in Connect 2026-11-28 |
+| Version | 1.1 (build 9, iOS 27 SDK; 1.0 is live since 2026-10-26). The same game as 1.0, rebuilt so the version can carry the new search results image; version created in Connect 2026-11-28 |
 | Copyright | 2026 Aguach1leLabs |
 | Release | Automatically release this version (portfolio default; the older doc suggested manual, which is fine too) |
 | Game Center | On. Attach all five leaderboards to this version, by Leaderboard ID: `CP001` construction profit, `CP002` startup profit, `CP003` import profit, `CP004` cost master (low to high), `CP005` time master (low to high). Details: [GameCenter_Setup.md](GameCenter_Setup.md) |
@@ -205,7 +205,7 @@ Not offered in Vietnam (a Games-category app there needs a local game licence). 
 Not applicable: a game, not financial, investment or business advice. Companies, clients and events are fictional (one text-only warehouse-injury event, no images). The economies, texts and art are our own; there is no protected third-party material.
 
 OTHER NOTES
-This update changes no features: it is the same game as the live 1.0, rebuilt as 1.1, with new App Store images (a search results image).
+This update changes no features: it is the same game as the live 1.0, rebuilt with the iOS 27 SDK as 1.1, with new App Store images (a search results image).
 ```
 
 ### Attachment: the screen recording

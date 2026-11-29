@@ -178,7 +178,7 @@ Actualizada para iOS 27. Todo funciona como antes, y tus partidas, puntuaciones 
 |---|---|
 | Sign-in required | No (no account exists) |
 | Contact name | Enrique Galicia |
-| Contact email | mat.enrique.galicia@gmail.com |
+| Contact email | arq.enrique.galicia@gmail.com (the user, 2026-11-29) |
 | Contact phone | Entered in App Store Connect (already on this record from earlier submissions) |
 | Reply to the 4.3 rejection | Paste the round-2 reply from [AppReview_Uniqueness.md](AppReview_Uniqueness.md) into the Resolution Center |
 
